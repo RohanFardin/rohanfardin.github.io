@@ -1,0 +1,11 @@
+# Rohan Fardin
+
+> Rohan Fardin is an AI & Automation Engineer based in Tongi, Dhaka, Bangladesh. He builds RAG chatbots, AI agents and LLM applications that automate sales and customer support for real teams, across websites, WhatsApp and Messenger. His chatbots at Ray White Ltd serve 3,000+ users.
+
+- [Rohan Fardin | AI & Automation Engineer](https://rohanfardin.github.io/)
+- [RAG Chatbots for Business](https://rohanfardin.github.io/services/rag-chatbots/)
+- [AI Agents & Workflow Automation](https://rohanfardin.github.io/services/ai-agents/)
+- [LLM Application Development](https://rohanfardin.github.io/services/llm-applications/)
+- [LinkedIn](https://www.linkedin.com/in/rohan-fardin/)
+- [GitHub](https://github.com/RohanFardin)
+- [YouTube](https://www.youtube.com/@RohanFardinAI)
